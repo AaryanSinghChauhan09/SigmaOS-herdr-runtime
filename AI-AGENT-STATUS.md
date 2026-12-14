@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-herdr-runtime
 - **Description:** Runtime agent and live coding environment for SigmaOS
-- **Implementation:** Rust crate — 1 source file(s), ~84 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~107 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (2026-12-08)
+- **Last commit:** chore: add standard SigmaOS files to SigmaOS-herdr-runtime (2026-12-11)
 - **Working tree:** clean
 
 ## Connection status
