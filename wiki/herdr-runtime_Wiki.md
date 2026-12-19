@@ -1,47 +1,32 @@
 # SigmaOS-herdr-runtime Component Wiki
 
-## Overview
-SigmaOS-herdr-runtime provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+Runtime agent and live coding environment for SigmaOS
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-herdr-runtime Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-herdr-runtime Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-herdr-runtime Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-herdr-runtime APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-herdr-runtime extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-herdr-runtime follows a SigmaOS-herdr-runtime pattern:
-- **SigmaOS-herdr-runtime Core**: Provides SigmaOS-herdr-runtime support, SigmaOS-herdr-runtime management, and SigmaOS-herdr-runtime tracking
-- **Management**: Supports SigmaOS-herdr-runtime management, SigmaOS-herdr-runtime configuration, and SigmaOS-herdr-runtime lifecycle
-- **Tracking**: Supports SigmaOS-herdr-runtime status, SigmaOS-herdr-runtime tracking, and SigmaOS-herdr-runtime lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-herdr-runtime configurations or unsupported SigmaOS-herdr-runtime types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-herdr-runtime by given configuration
-- Register a SigmaOS-herdr-runtime by given name
-- Get SigmaOS-herdr-runtime status and SigmaOS-herdr-runtime availability
-- Track SigmaOS-herdr-runtime management and SigmaOS-herdr-runtime tracking
-- Error types for SigmaOS-herdr-runtime failure scenarios or unsupported SigmaOS-herdr-runtime types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-herdr-runtime configuration
-2. **Act**: Execute the code under test (SigmaOS-herdr-runtime init, SigmaOS-herdr-runtime management)
-3. **Assert**: Verify the expected SigmaOS-herdr-runtime results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-herdr-runtime initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-herdr-runtime failure scenarios
-- Unit tests provided for SigmaOS-herdr-runtime management and configuration
-- Integration tests for full SigmaOS-herdr-runtime system with actual SigmaOS-herdr-runtime integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-herdr-runtime types
-- Expand SigmaOS-herdr-runtime capabilities (SigmaOS-herdr-runtime features, SigmaOS-herdr-runtime configurations, SigmaOS-herdr-runtime tracking)
-- Add lifecycle features (SigmaOS-herdr-runtime tracking, SigmaOS-herdr-runtime lifecycle, SigmaOS-herdr-runtime propagation)
-- Create integration tests with actual SigmaOS-herdr-runtime systems and SigmaOS-herdr-runtime integration
-- Implement SigmaOS-herdr-runtime persistence and SigmaOS-herdr-runtime state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-herdr-runtime-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
