@@ -1,6 +1,6 @@
 ---
 name: sigmaos-herdr-runtime-maintenance
-description: Maintain SigmaOS-herdr-runtime (system): Runtime agent and live coding environment for SigmaOS
+description: "Maintain SigmaOS-herdr-runtime (system): Runtime agent and live coding environment for SigmaOS"
 ---
 
 # SigmaOS-herdr-runtime Maintenance & Parity Skill
