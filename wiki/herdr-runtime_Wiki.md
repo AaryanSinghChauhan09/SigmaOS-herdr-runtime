@@ -4,7 +4,7 @@ Runtime agent and live coding environment for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-herdr-runtime`
 - **Maturity:** Implemented
 - **Language:** rust
 
